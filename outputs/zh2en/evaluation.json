@@ -1,0 +1,80 @@
+{
+  "direction": "zh2en",
+  "num_samples": 1000,
+  "checkpoint": "best.pt",
+  "greedy": {
+    "bleu4": 16.05,
+    "bleu4_smoothed": 16.06,
+    "precisions": [
+      0.4675,
+      0.2071,
+      0.1105,
+      0.0641
+    ],
+    "bp": 0.9916
+  },
+  "beam4": {
+    "bleu4": 16.82,
+    "bleu4_smoothed": 16.82,
+    "precisions": [
+      0.502,
+      0.237,
+      0.1344,
+      0.081
+    ],
+    "bp": 0.8866,
+    "sacrebleu": 15.29
+  },
+  "samples": [
+    {
+      "src": "9. 《全球行动纲领》协调处得到比利时的财政支持，目前正帮助埃及、尼日利亚、坦桑尼亚联合共和国、斯里兰卡和也门制订试行的保护海洋环境免受陆地活动影响的国家行动方案。",
+      "ref": "The Global Programme of Action Coordination Office, with the financial support of Belgium, is currently assisting Egypt, Nigeria, United Republic of Tanzania, Sri Lanka and Yemen to develop pilot national programmes of action for the protection of the marine environment from land-based activities.",
+      "hyp": "The financial support of the Global Programme of Action has been helped to help Egypt, Nigeria, Nigeria, Nigeria, Nigeria, Nigeria, the United Republic of Tanzania, the United Republic of Tanzania, the United Nations, Nigeria, Nigeria, the United Nations Environment and the Environment Programme of Action."
+    },
+    {
+      "src": "该论坛达成的亚洲和非洲国家私营公司间的商业合同超过了2,400万美元。",
+      "ref": "The forum produced business contracts amounting to more than $24 million between Asian and African private companies.",
+      "hyp": "The Forum has reached a commercial contract for the Asian and African States in Africa and African countries in the African countries."
+    },
+    {
+      "src": "大概自1968年委员会开始执行其任务以来，委员会从未遇到被占领土内的巴勒斯坦人和其他阿拉伯人如此愤怒和悲惨过，以及其基本人权和基本自由如此不受尊重。",
+      "ref": "Not since the inception of its mandate in 1968 has the Committee ever confronted such anger and misery among the Palestinian people and other Arabs in occupied territories and disrespect for their basic human rights and fundamental freedoms.",
+      "hyp": "The Committee began to implement its mandate since 1968 Commission since 1968 the Committee since 1968 the Commission had never met in the occupied Palestinian territories and other Arab and other Arabs, as well as to respect the human rights and fundamental freedoms and fundamental freedoms."
+    },
+    {
+      "src": "“6. 又欢迎经济转型国家渴望进一步开展区域、次区域和区域间合作，请联合国系统加强同其成员包括经济转型国家的各区域和次区域合作组织的对话，并增加对它们的支助；",
+      "ref": "“6. Also welcomes the aspiration of the countries with economies in transition towards the further development of regional, subregional and interregional cooperation, and invites the United Nations system to enhance dialogue with and increase support to the regional and subregional cooperation organizations whose membership includes the countries with economies in transition;",
+      "hyp": "“6. Also welcomes further regional, regional and subregional cooperation with the United Nations system, regional and regional cooperation with the United Nations system, to strengthen its members of the United Nations system, including the regional and subregional organizations, as well as to increase their support their support;"
+    },
+    {
+      "src": "提及的其他名字不在名单上。",
+      "ref": "Other names mentioned are not listed.",
+      "hyp": "Other names are not in the list."
+    },
+    {
+      "src": "你可以吗 可以了",
+      "ref": "You got that? You all right? We're very, very ready!",
+      "hyp": "You can't do it."
+    },
+    {
+      "src": "38. 马达加斯加格洛里厄斯群岛、新胡安岛、欧罗巴岛和印度巴萨斯岛问题（2005年9月20日第60/503 A号决定）。",
+      "ref": "Question of the Malagasy islands of Glorieuses, Juan de Nova, Europa and Bassas da India (decision 60/503 A of 20 September 2005).",
+      "hyp": "Malaysia, New York and India (resolution 60/51 of 20 September 2005)."
+    },
+    {
+      "src": "根据难民专员办事处的说法，需要采取进一步具体措施，例如将阿族人纳入地方警察部队以及使该地区非军事化等等，以便消除该地区紧张根源。",
+      "ref": "According to UNHCR, further concrete measures, such as the inclusion of ethnic Albanians in the local police forces and the demilitarization of the area, are needed in order to address the sources of tension in the area.",
+      "hyp": "According to the UNHCR's Office, the UNHCR needs to take further specific measures, such as the establishment of the local police forces, as well as a result of the region and the region."
+    },
+    {
+      "src": "不，他脑子不清楚。",
+      "ref": "No. He's not thinking straight.",
+      "hyp": "No, he doesn't know."
+    },
+    {
+      "src": "我们想解释我们对决议草案A/C.5/54/L.69的投票。",
+      "ref": "We wanted to explain our vote on draft resolution A/C.5/54/L.69.",
+      "hyp": "We want to explain the vote of the draft resolution A/C.5/54/L.699."
+    }
+  ]
+}

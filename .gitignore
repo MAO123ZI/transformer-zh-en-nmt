@@ -1,0 +1,24 @@
+# Python / 虚拟环境
+.venv/
+venv/
+runtime/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# 大体积数据与训练权重（按需从 OPUS-100 重新生成）
+data/raw/
+data/processed/
+*.parquet
+*.pkl
+*.pt
+*.bin
+
+# 日志与系统文件
+*.log
+.workbuddy/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

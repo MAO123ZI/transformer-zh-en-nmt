@@ -1,0 +1,16 @@
+{
+  "direction": "en2zh",
+  "src_lang": "en",
+  "tgt_lang": "zh",
+  "src_vocab_size": 8000,
+  "tgt_vocab_size": 8000,
+  "d_model": 128,
+  "n_heads": 4,
+  "n_layers": 2,
+  "d_ff": 512,
+  "max_len": 112,
+  "dropout": 0.1,
+  "pad_idx": 0,
+  "bos_id": 2,
+  "eos_id": 3
+}

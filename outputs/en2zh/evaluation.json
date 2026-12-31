@@ -1,0 +1,80 @@
+{
+  "direction": "en2zh",
+  "num_samples": 1000,
+  "checkpoint": "best.pt",
+  "greedy": {
+    "bleu4": 19.87,
+    "bleu4_smoothed": 19.87,
+    "precisions": [
+      0.4888,
+      0.2856,
+      0.1747,
+      0.1152
+    ],
+    "bp": 0.8629
+  },
+  "beam4": {
+    "bleu4": 20.56,
+    "bleu4_smoothed": 20.57,
+    "precisions": [
+      0.5278,
+      0.3202,
+      0.2032,
+      0.1373
+    ],
+    "bp": 0.7848,
+    "sacrebleu": 19.46
+  },
+  "samples": [
+    {
+      "src": "The Global Programme of Action Coordination Office, with the financial support of Belgium, is currently assisting Egypt, Nigeria, United Republic of Tanzania, Sri Lanka and Yemen to develop pilot national programmes of action for the protection of the marine environment from land-based activities.",
+      "ref": "9. 《全球行动纲领》协调处得到比利时的财政支持，目前正帮助埃及、尼日利亚、坦桑尼亚联合共和国、斯里兰卡和也门制订试行的保护海洋环境免受陆地活动影响的国家行动方案。",
+      "hyp": "全球行动协调协调办事处,目前正在协助埃及、坦桑尼亚、坦桑尼亚共和国、坦桑尼亚共和国、巴尼亚、巴尼亚、埃尼亚共和国和西尼亚共和国发展活动。"
+    },
+    {
+      "src": "The forum produced business contracts amounting to more than $24 million between Asian and African private companies.",
+      "ref": "该论坛达成的亚洲和非洲国家私营公司间的商业合同超过了2,400万美元。",
+      "hyp": "企业公司的商业合同合同从亚洲和非洲公司之间超过200万美元。"
+    },
+    {
+      "src": "Not since the inception of its mandate in 1968 has the Committee ever confronted such anger and misery among the Palestinian people and other Arabs in occupied territories and disrespect for their basic human rights and fundamental freedoms.",
+      "ref": "大概自1968年委员会开始执行其任务以来，委员会从未遇到被占领土内的巴勒斯坦人和其他阿拉伯人如此愤怒和悲惨过，以及其基本人权和基本自由如此不受尊重。",
+      "hyp": "自从1968年,委员会以来,委员会从1968年以来,在巴勒斯坦领土和被占领巴勒斯坦领土和被占领巴勒斯坦领土和人权和基本自由。"
+    },
+    {
+      "src": "“6. Also welcomes the aspiration of the countries with economies in transition towards the further development of regional, subregional and interregional cooperation, and invites the United Nations system to enhance dialogue with and increase support to the regional and subregional cooperation organizations whose membership includes the countries with economies in transition;",
+      "ref": "“6. 又欢迎经济转型国家渴望进一步开展区域、次区域和区域间合作，请联合国系统加强同其成员包括经济转型国家的各区域和次区域合作组织的对话，并增加对它们的支助；",
+      "hyp": "“66. 又欢迎国家国家、区域和次区域区域合作,并请联合国系统各区域合作,并请加强区域合作,并请各区域区域一级进行对话;"
+    },
+    {
+      "src": "Other names mentioned are not listed.",
+      "ref": "提及的其他名字不在名单上。",
+      "hyp": "其他姓名名单。"
+    },
+    {
+      "src": "You got that? You all right? We're very, very ready!",
+      "ref": "你可以吗 可以了",
+      "hyp": "你有什么事吗?"
+    },
+    {
+      "src": "Question of the Malagasy islands of Glorieuses, Juan de Nova, Europa and Bassas da India (decision 60/503 A of 20 September 2005).",
+      "ref": "38. 马达加斯加格洛里厄斯群岛、新胡安岛、欧罗巴岛和印度巴萨斯岛问题（2005年9月20日第60/503 A号决定）。",
+      "hyp": "马加加加斯地区问题问题问题问题,Jagulaga(2005年9月20日至20日)。"
+    },
+    {
+      "src": "According to UNHCR, further concrete measures, such as the inclusion of ethnic Albanians in the local police forces and the demilitarization of the area, are needed in order to address the sources of tension in the area.",
+      "ref": "根据难民专员办事处的说法，需要采取进一步具体措施，例如将阿族人纳入地方警察部队以及使该地区非军事化等等，以便消除该地区紧张根源。",
+      "hyp": "据难民专员办事处还进一步具体措施,例如在当地警察和恢复地区警察部队,以便解决地区地区地区地区和军事行动领域。"
+    },
+    {
+      "src": "No. He's not thinking straight.",
+      "ref": "不，他脑子不清楚。",
+      "hyp": "不,他不是想"
+    },
+    {
+      "src": "We wanted to explain our vote on draft resolution A/C.5/54/L.69.",
+      "ref": "我们想解释我们对决议草案A/C.5/54/L.69的投票。",
+      "hyp": "我们想解释我们对决议草案A/C.5/54/L.6。"
+    }
+  ]
+}
