@@ -1,3 +1,5 @@
+http://127.0.0.1:8765/
+
 # NLP-5：基于 Transformer 的中英文神经机器翻译
 
 从零实现 Transformer 编码器-解码器，完成 **中译英（zh→en）** 与 **英译中（en→zh）** 双向神经机器翻译，并使用 BLEU-4 评价。
@@ -94,6 +96,29 @@ python src/evaluate.py --direction en2zh
 # 5) 单句翻译与注意力可视化
 python src/translate.py --direction zh2en --text "我喜欢学习机器学习。" --visualize
 ```
+
+## 4.5 全栈训练平台（Web UI）
+
+基于上述同一套 Transformer 模型搭建本地全栈训练平台，使用 Python 标准库 HTTP 服务 + 原生前端，无需额外安装 Web 依赖：
+
+```bash
+# Windows 可直接双击 platform/start.bat
+python platform/server.py --host 127.0.0.1 --port 8765
+# 浏览器打开 http://127.0.0.1:8765
+```
+
+平台功能菜单：
+
+| 菜单 | 功能 |
+| --- | --- |
+| 算力概览 | 检测本地 GPU/CPU、跑矩阵乘法基准（GFLOPS），自动推荐并回退训练设备 |
+| 菜单一 · 数据管理 | 数据加载与统计、句对表格分页显示、按比例与种子划分 train/val/test、平行语料增强（源端词丢弃、相邻词交换、大小写/标点扰动、双向互换）与预览导出 |
+| 菜单二 · 模型加载 | 选择已有 `best.pt`/`last.pt` 或平台训练权重，可视化 Encoder-Decoder 架构、模块参数明细与配置，前向形状冒烟验证 |
+| 菜单三 · 模型训练 | 配置轮数、批次、学习率、优化器（AdamW/Adam/SGD）、warmup、标签平滑、AMP、设备与断点续训；两个图形区实时对比训练/验证损失与 Token 准确率/BLEU-4 |
+| 菜单四 · 模型管理 | 模型文件列表、上传/删除、格式转换（TorchScript、纯权重、配置 JSON、ONNX）与下载 |
+| 菜单五 · 模型推理 | 单句/批量翻译、贪心/束搜索、编码器自注意力与解码器交叉注意力热力图、快速 BLEU-4 评估 |
+
+> 原需求中「加载新图片预测」属通用视觉任务模板，本作业为文本翻译，故适配为「加载新文本/文本文件预测并可视化注意力」。
 
 ## 5. 模型要点
 
