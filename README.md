@@ -1,4 +1,4 @@
-http://127.0.0.1:8765/
+[http://127.0.0.1:8765/](https://nmt-training-platform.app.workbuddy.host/?sharecode=3CUGAMGJ22)
 
 # NLP-5：基于 Transformer 的中英文神经机器翻译
 
